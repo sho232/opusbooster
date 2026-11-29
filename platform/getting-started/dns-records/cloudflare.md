@@ -19,7 +19,7 @@ description: Cloudflare で管理しているドメインに、OpusBooster 用�
 | **A** | `@` | 画面に表示された数字（IPアドレス） | **DNS only（灰色）** |
 | **CNAME** | `www` | 画面に表示された値 | **DNS only（灰色）** |
 
-**B. メールを自分のドメインから送る（2行）** — 値は「**メール & オートメーション → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
+**B. メールを自分のドメインから送る（2行）** — 値は「**メッセージ & ワークフロー → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
 
 | Type | Name | Content / Target | Proxy status |
 |---|---|---|---|
@@ -43,13 +43,13 @@ description: Cloudflare で管理しているドメインに、OpusBooster 用�
 
 {% hint style="danger" %}
 **「Proxy status」は灰色の雲（DNS only）にしてください。**
-オレンジ色の雲（Proxied）のままだと、メールの署名の確認ができず、いつまでも「確認済み」になりません。サイト用の行も、OpusBooster が SSL（鍵マーク）を発行する妨げにならないよう、灰色にしておくのが確実です。Cloudflare の公式説明にも、メール認証用（DKIM）のレコードは DNS only にするよう書かれています。
+オレンジ色の雲（Proxied）のままだと、メールの署名の確認ができず、いつまでも「検証済み」になりません。サイト用の行も、OpusBooster が SSL（鍵マーク）を発行する妨げにならないよう、灰色にしておくのが確実です。Cloudflare の公式説明にも、メール認証用（DKIM）のレコードは DNS only にするよう書かれています。
 {% endhint %}
 
 ## 追加したあと
 
 * **サイト用**: OpusBooster の「ドメイン」画面で接続の状態を確認します。Cloudflare は 5 分ほどで反映されることが多く、最長 48 時間。→ [カスタムドメインの接続](../custom-domain.md)
-* **メール用**: 「ドメインと送信者」で「**ステータスを更新**」を押します。5 分ほど、長くて 48 時間で「確認済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
+* **メール用**: 「ドメインと送信者」の一覧で、歯車 →「**ステータスの更新**」を押します。5 分ほど、長くて 48 時間で「検証済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
 
 ## Cloudflare の公式の説明（英語）
 
