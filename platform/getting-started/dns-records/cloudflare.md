@@ -37,7 +37,7 @@ description: Cloudflare で管理しているドメインに、OpusBooster 用�
 3. 「**Add record**（レコードを追加）」を押し、上で決めた行を **1行ずつ**入れて「**Save**（保存）」。
    * **Name**: 表のとおり（`www` や `def._domainkey` のあとの「.あなたのドメイン」は自動で付きます）
    * **Content / Target**: OpusBooster の画面からコピーボタンで貼る
-   * **Proxy status**: 雲のマークを**灰色（DNS only）**にする
+   * **Proxy status**: 雲のマークを**灰色**（DNS only）にする
 
 <!-- 📷 スクショ: 手順3 Add record のフォーム。Proxy status の雲アイコンが灰色になっている状態を赤枠で -->
 
