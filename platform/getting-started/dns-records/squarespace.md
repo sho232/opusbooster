@@ -22,7 +22,7 @@ description: Google Domains や Google Workspace で取得したドメイン（�
 | **A** | `@` | 画面に表示された数字（IPアドレス） |
 | **CNAME** | `www` | 画面に表示された値 |
 
-**B. メールを自分のドメインから送る（2行）** — 値は「**メール & オートメーション → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
+**B. メールを自分のドメインから送る（2行）** — 値は「**メッセージ & ワークフロー → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
 
 | Type | Host | Data / Text |
 |---|---|---|
@@ -51,7 +51,7 @@ description: Google Domains や Google Workspace で取得したドメイン（�
 ## 追加したあと
 
 * **サイト用**: OpusBooster の「ドメイン」画面で接続の状態を確認します。Squarespace の反映は 24〜48 時間かかることがあります。→ [カスタムドメインの接続](../custom-domain.md)
-* **メール用**: 「ドメインと送信者」で「**ステータスを更新**」を押します。24〜48 時間で「確認済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
+* **メール用**: 「ドメインと送信者」の一覧で、歯車 →「**ステータスの更新**」を押します。24〜48 時間で「検証済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
 
 ## 公式の説明（英語）
 

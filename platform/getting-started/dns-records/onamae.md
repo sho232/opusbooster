@@ -19,7 +19,7 @@ description: お名前.com で管理しているドメインに、OpusBooster �
 | **A** | 空欄 | 画面に表示された数字（IPアドレス。4つの欄に分けて入れます） |
 | **CNAME** | `www` | 画面に表示された値 |
 
-**B. メールを自分のドメインから送る（2行）** — 値は「**メール & オートメーション → 設定 → ドメインと送信者**」画面のものを使います。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
+**B. メールを自分のドメインから送る（2行）** — 値は「**メッセージ & ワークフロー → 設定 → ドメインと送信者**」画面のものを使います。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
 
 | TYPE | ホスト名 | VALUE |
 |---|---|---|
@@ -63,7 +63,7 @@ description: お名前.com で管理しているドメインに、OpusBooster �
 ## 追加したあと
 
 * **サイト用**: OpusBooster の「ドメイン」画面で接続の状態を確認します。反映まで最長 48 時間。→ [カスタムドメインの接続](../custom-domain.md)
-* **メール用**: 「ドメインと送信者」で「**ステータスを更新**」を押します。通常 10〜15 分、長くて 48 時間で「確認済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
+* **メール用**: 「ドメインと送信者」の一覧で、歯車 →「**ステータスの更新**」を押します。通常 10〜15 分、長くて 48 時間で「検証済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
 
 ## お名前.com の公式の説明
 

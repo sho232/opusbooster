@@ -19,7 +19,7 @@ a @ ここにOpusBoosterに表示された数字（IPアドレス）
 cname www ここにOpusBoosterに表示された値.
 ```
 
-**B. メールを自分のドメインから送る（2行）** — 値は「**メール & オートメーション → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
+**B. メールを自分のドメインから送る（2行）** — 値は「**メッセージ & ワークフロー → 設定 → ドメインと送信者**」画面のもの。→ [メールドメインの接続](../../email-and-automation/email-domain-connection.md)
 
 ```
 txt @ ここにOpusBoosterに表示された長い文字列
@@ -59,7 +59,7 @@ cname def._domainkey client._domainkey.app-sources.com.
 ## 追加したあと
 
 * **サイト用**: OpusBooster の「ドメイン」画面で接続の状態を確認します。バリュードメインの反映は 5〜30 分ほど、最長 48 時間。→ [カスタムドメインの接続](../custom-domain.md)
-* **メール用**: 「ドメインと送信者」で「**ステータスを更新**」を押します。5〜30 分ほど、長くて 48 時間で「確認済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
+* **メール用**: 「ドメインと送信者」の一覧で、歯車 →「**ステータスの更新**」を押します。5〜30 分ほど、長くて 48 時間で「検証済み」。→ [反映を待つ・うまくいかないとき](../../email-and-automation/email-domain-connection.md#not-verified)
 
 ## バリュードメインの公式の説明
 
