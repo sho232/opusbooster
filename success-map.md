@@ -18,9 +18,9 @@ description: やりたいことから逆算してOpusBoosterの使い方を探�
 どのゴールを目指す場合も、まずこの4つを済ませておくと後がスムーズです。時系列で1日ずつ進めたい方は、[最初の7日間チェックリスト](first-7-days.md)をどうぞ。
 
 1. [ウェブサイトとファネルについて](platform/getting-started/websites-and-funnels.md) — 2つの作り方の違いを理解する
-2. [カスタムドメインの接続](platform/getting-started/custom-domain.md) — あなた独自のドメインで公開する
-3. [メールドメインの接続](platform/email-and-automation/email-domain-connection.md) — メールがきちんと届くようにする
-4. [ビルダーでページを編集する方法](platform/getting-started/edit-pages-in-builder.md) — ページ編集の基本操作を覚える
+2. [ビルダーでページを編集する方法](platform/getting-started/edit-pages-in-builder.md)と[変更を公開する](platform/getting-started/publish-changes.md) — 直して、外に出すまでを覚える
+3. [カスタムドメインの接続](platform/getting-started/custom-domain.md) — あなた独自のドメインで公開する
+4. [メールドメインの接続](platform/email-and-automation/email-domain-connection.md) — メールがきちんと届くようにする
 
 商品を販売する予定があれば、[決済サービスとの接続](platform/online-shop/payment-services.md)と[特商法の設定](platform/online-shop/tokushoho-setup-individual.md)もこの段階で済ませておきましょう。
 
