@@ -26,6 +26,12 @@ description: OpusBooster公式サポートサイト。ウェブサイト・フ�
 [success-map.md](success-map.md)
 {% endcontent-ref %}
 
+使い始めたばかりの方は、1日ずつ進めるチェックリストもあります。
+
+{% content-ref url="first-7-days.md" %}
+[first-7-days.md](first-7-days.md)
+{% endcontent-ref %}
+
 機能ごとに調べたい方は、以下のガイドからビジネスの仕組み化をはじめましょう！
 
 {% content-ref url="platform/getting-started/" %}
