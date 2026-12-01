@@ -1,22 +1,25 @@
 # 追加設定
 
-ファネルの中には、さらに追加の設定項目があります。
+[ステップ画面](funnel-overview.md#open-funnel-steps)の右上の **設定** を押すと、「ファネルの設定」が開きます。「一般」では、次のことを決めます。
 
-* フローティングチェックアウトボタンを表示する
+* **題名**: ファネルの名前
+* **ファビコン** と **ソーシャル共有された画像**
+* **ファネルからストア商品への直接リンクを削除する**
+* **顧客にカート内の商品とチェックアウトボタンを表示する**（[フローティングチェックアウトボタン](#floating-checkout-button)）
 
-![](<../../.gitbook/assets/スクリーンショット 2024-09-03 21.19.33.png>)
+<figure><img src="../../.gitbook/assets/funnel-settings-general.png" alt="ファネルの設定の一般"><figcaption></figcaption></figure>
 
 ### カスタムドメインを接続する <a href="#connecting-your-domain" id="connecting-your-domain"></a>
 
 ウェブサイトと複数のファネルを含むプロジェクトがある場合、異なるドメインに別のファネルを用意することができます。ドメインタブに移動し、ウェブサイトのドメインを追加するのと同じ手順でファネルのドメイン接続を設定してください。
 
-<figure><img src="../../.gitbook/assets/スクリーンショット 2024-09-03 22.28.57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/funnel-settings-domain.png" alt="ファネルのドメインの設定"><figcaption><p>「ドメイン」で「既存のドメインを接続」を押します</p></figcaption></figure>
 
 次に、ファネルで提供された値を使用して、ドメインプロバイダーでDNS設定を構成します。**ドメインが認証されると、赤から緑に変わります。**
 
 ![](<../../.gitbook/assets/スクリーンショット 2024-09-03 22.32.05.png>)
 
-### フローティングチェックアウトボタンを表示する
+### フローティングチェックアウトボタンを表示する <a href="#floating-checkout-button" id="floating-checkout-button"></a>
 
 訪問者がカートに商品を追加したときに、フローティングチェックアウトボタンを表示するように選択できます。このボタンは画面の右上にアイコンとして表示されます。ここでは、表示タイプに 2 つのオプションがあります。
 

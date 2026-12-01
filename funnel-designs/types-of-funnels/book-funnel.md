@@ -97,9 +97,9 @@ OpusBoosterでは、[トリップワイヤーファネル](tripwire-funnel.md)�
 
 ### アップセル(購入直後の追加提案)
 
-注文が終わった直後に、もう1つだけ商品を案内するページです。チェックアウトを置いたファネルステップで「**+アップセルやダウンセルを追加**」を選び、ページかポップアップを選んで作ります。詳しい手順は[アップセル & ダウンセル](../../platform/funnels/upsell-downsell.md)をご覧ください。
+注文が終わった直後に、もう1つだけ商品を案内するページです。チェックアウトを置いたファネルステップで「**＋ アップセルやダウンセルを追加**」を押し、アップセルを選んでから、ページかポップアップを選んで作ります。詳しい手順は[アップセル & ダウンセル](../../platform/funnels/upsell-downsell.md)をご覧ください。
 
-<figure><img src="../../.gitbook/assets/fd-book-add-upsell-bar.png" alt=""><figcaption><p>チェックアウトを置いたステップには、緑の「+ アップセルやダウンセルを追加」が出ます。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/funnel-upsell-choice.png" alt=""><figcaption><p>チェックアウトを置いたステップの下の「＋ アップセルやダウンセルを追加」を押すと、アップセルかダウンセルかを選べます。</p></figcaption></figure>
 
 ここで案内するのは、同じテーマの「おかわり」ではありません。本を手にした人が、**次に必要になるもの**です。
 
