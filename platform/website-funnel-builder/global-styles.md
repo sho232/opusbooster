@@ -126,7 +126,7 @@ Ocean（青）、Sunset（オレンジ）、Forest（緑）、Violet（紫）、
 3. 使うなら右上の「**このスキンを使う**」、やめるなら「**キャンセル**」を押します
 4. 右上の公開ボタン（上向きの矢印）から「**公開**」まで進めます（[変更を公開する](../getting-started/publish-changes.md)）
 
-<figure><img src="../../.gitbook/assets/builder-2026-12-skins-03-preview.png" alt="スキン「設計図」の試し表示。右上にキャンセルとこのスキンを使うのボタンがある"><figcaption>スキン「設計図」の試し表示。「キャンセル」を押せば、何も変わりません</figcaption></figure>
+<figure><img src="../../.gitbook/assets/builder-2026-12-skins-03-preview.png" alt="スキン「切手」の試し表示。写真が切手のように傾き、右上にキャンセルとこのスキンを使うのボタンがある"><figcaption>スキン「切手」の試し表示。「キャンセル」を押せば、何も変わりません</figcaption></figure>
 
 「**控えめ**」の印が付いた5つ（浮き上がり・すりガラス・布目・ワンポイント・雑誌）は、変化が穏やかです。**教室や活動のサイトで試すなら、まずこの5つからがおすすめです。**
 
