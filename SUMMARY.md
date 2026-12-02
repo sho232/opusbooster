@@ -327,6 +327,7 @@
 * [一斉配信を送る](line-integration/deliver/broadcasts.md)
 * [シナリオ配信を作る](line-integration/deliver/scenarios.md)
   * [AIに相談してシナリオを作る](line-integration/deliver/scenario-ai-consult.md)
+  * [カード型メッセージを送る](line-integration/deliver/scenario-flex-card.md)
 * [リッチメニューを作って公開する](line-integration/deliver/rich-menus.md)
 * [ダッシュボードの見方](line-integration/watch/dashboard.md)
 * [友だちリストと絞り込み](line-integration/watch/contacts.md)
