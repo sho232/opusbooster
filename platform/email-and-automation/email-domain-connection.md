@@ -127,5 +127,5 @@ OpusBooster の「ドメインと送信者」に戻り、一覧の「**ドメイ
 {% hint style="success" %}
 **自分の場合はどう使えばいいか**
 
-[OpusBoosterの機能全体](https://opusbooster.com/features)を見る。設計から相談したい方は[15分の無料相談](https://opusbooster.com/consultation)、まず触ってみたい方は[14日間の無料トライアル](https://opusbooster.com/register)（クレジットカード不要）から。
+[OpusBoosterの機能全体](https://opusbooster.com/all-features)を見る。設計から相談したい方は[15分の無料相談](https://opusbooster.com/consultation)、まず触ってみたい方は[14日間の無料トライアル](https://opusbooster.com/register)（クレジットカード不要）から。
 {% endhint %}
