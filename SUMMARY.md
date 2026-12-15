@@ -350,13 +350,13 @@
 ## オートウェビナー <a href="#webinar" id="webinar"></a>
 
 * [オートウェビナーでできること](line-integration/webinar/README.md)
-  * [最初の 1 本を作る](line-integration/webinar/create-first-webinar.md)
-  * [公開して、予約ページを配る](line-integration/webinar/publish-and-share.md)
-  * [参加者に届くお知らせ](line-integration/webinar/notices.md)
-  * [もっと使いこなす](line-integration/webinar/advanced.md)
-  * [オートメーションと組み合わせる (任意)](line-integration/webinar/ob-automation.md)
-  * [オートメーション用のセットアップ (任意)](line-integration/webinar/setup-once.md)
-  * [こまったとき](line-integration/webinar/trouble.md)
+* [最初の 1 本を作る](line-integration/webinar/create-first-webinar.md)
+* [公開して、予約ページを配る](line-integration/webinar/publish-and-share.md)
+* [参加者に届くお知らせ](line-integration/webinar/notices.md)
+* [もっと使いこなす](line-integration/webinar/advanced.md)
+* [オートメーションと組み合わせる (任意)](line-integration/webinar/ob-automation.md)
+* [オートメーション用のセットアップ (任意)](line-integration/webinar/setup-once.md)
+* [こまったとき](line-integration/webinar/trouble.md)
 
 ## 内部インテグレーション <a href="#internal-integrations" id="internal-integrations"></a>
 
