@@ -22,6 +22,8 @@ description: やりたいことから逆算してOpusBoosterの使い方を探�
 3. [カスタムドメインの接続](platform/getting-started/custom-domain.md) — あなた独自のドメインで公開する
 4. [メールドメインの接続](platform/email-and-automation/email-domain-connection.md) — メールがきちんと届くようにする
 
+教室や活動のサイトをこれから作る方は、[AIと一緒に、教室のホームページを作る](platform/getting-started/start-guide-ai.md)から始めてください。AI が教室向けのデザインを提案し、あなたの教室用に仕上げます。AI を使わずに進めたい方は、[AIを使わずに、教室のホームページを作る](platform/getting-started/start-guide-manual.md)をどうぞ。
+
 商品を販売する予定があれば、[決済サービスとの接続](platform/online-shop/payment-services.md)と[特商法の設定](platform/online-shop/tokushoho-setup-individual.md)もこの段階で済ませておきましょう。
 
 ## 🎯 メールリストを集めたい <a href="#leads" id="leads"></a>

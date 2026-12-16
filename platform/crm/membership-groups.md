@@ -17,7 +17,7 @@
 * チェックアウト後のリダイレクト
 * 会員ログイン時
 
-メンバーを誘導するページやファネルステップを選択するだけです。
+メンバーを誘導するページを選択するだけです。
 
 <figure><img src="../../.gitbook/assets/c795f175-842f-4c69-9142-a96d6decd79e_b8f3a0f7-a35c-44e0-85a1-22ff9c5bc7b1.png" alt=""><figcaption></figcaption></figure>
 
