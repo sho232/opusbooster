@@ -8,6 +8,8 @@
 ## プラットフォーム <a href="#platform" id="platform"></a>
 
 * [はじめに](platform/getting-started/README.md)
+  * [AIと一緒に、教室のホームページを作る](platform/getting-started/start-guide-ai.md)
+  * [AIを使わずに、教室のホームページを作る](platform/getting-started/start-guide-manual.md)
   * [ウェブサイトとファネルについて](platform/getting-started/websites-and-funnels.md)
   * [プロジェクトを切り替える](platform/getting-started/switch-projects.md)
   * [スタッフや外注さんに入ってもらう（管理者の追加）](platform/getting-started/add-admins.md)
@@ -29,6 +31,9 @@
   * [Google Search Consoleに登録する](platform/getting-started/google-search-console-setup.md)
 * [ウェブサイト＆ファネルビルダー](platform/website-funnel-builder/README.md)
   * [ダッシュボード概要](platform/website-funnel-builder/dashboard-overview.md)
+  * [AIアシスタントに頼んで、ページを作る・直す](platform/website-funnel-builder/ai-assistant.md)
+  * [拠点サイトのテンプレートを、AIと一緒に直す](platform/website-funnel-builder/ai-customize-template.md)
+  * [Code Proで、押すと動く部品を作る](platform/website-funnel-builder/ai-code-pro.md)
   * [新規ページの追加](platform/website-funnel-builder/add-pages.md)
   * [演奏や作品を並べる（ポートフォリオ）](platform/website-funnel-builder/portfolio.md)
   * [サイトのトップページを変更する](platform/website-funnel-builder/set-homepage.md)
@@ -38,6 +43,7 @@
   * [メンバー限定ページの作成](platform/website-funnel-builder/member-pages.md)
   * [言語とタイムゾーンの設定](platform/website-funnel-builder/language-timezone.md)
   * [ファビコンとソーシャルシェア画像](platform/website-funnel-builder/favicon-social-share.md)
+  * [AIライティングアシスタント](platform/website-funnel-builder/ai-writing-assistant.md)
   * [ページのSEOスコアを確認する](platform/website-funnel-builder/seo-score.md)
   * [llms.txtでAIにサイトを理解させる](platform/website-funnel-builder/llms-txt.md)
   * [フォントの設定](platform/website-funnel-builder/font-settings.md)

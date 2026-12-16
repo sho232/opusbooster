@@ -30,19 +30,14 @@
 
 ### AIに文案を作らせる
 
-編集パネルの上段に、AIの機能が4つ並んでいます。
+編集パネルの左下にある赤い **AI** ボタンを押すと、文章を良くする・長くする・短くする・新しく書く・口調を変える、が使えます。
 
-<figure><img src="../../.gitbook/assets/image-92.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ai-writing-01-toolbar.png" alt="編集パネルの左下にある赤いAIボタン"><figcaption></figcaption></figure>
 
-| 機能 | 内容 |
-|---|---|
-| AI自動生成 | ゼロから見出しの文案を作ります |
-| リライト | いま入っている文章を書き換えます |
-| 拡張 | 短い文章をふくらませます |
-| 要約 | 長い文章を短くまとめます |
+くわしい使い方は [AIライティングアシスタント](../website-funnel-builder/ai-writing-assistant.md) をご覧ください。
 
 {% hint style="success" %}
-見出しは短いほうが読まれます。長くなってしまったときは**要約**にかけると、言いたいことを残したまま削れます。
+見出しは短いほうが読まれます。長くなってしまったときは **短くする** にかけると、言いたいことを残したまま削れます。
 {% endhint %}
 
 {% hint style="warning" %}
