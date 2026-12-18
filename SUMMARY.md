@@ -373,7 +373,7 @@
 * [メンバーシップ（継続課金）を確認する](mobile-app/memberships.md)
 * [連絡先を確認・追加する](mobile-app/contacts.md)
 * [予約を確認する](mobile-app/appointments.md)
-* [コミュニティのメンバーを確認する](mobile-app/members.md)
+* [サイトのメンバー（会員）を確認する](mobile-app/members.md)
 * [フォームの受信と購読者リストを確認する](mobile-app/forms-and-subscribers.md)
 * [チームメンバーにアプリで見せるサイトを選ぶ（チームアクセス）](mobile-app/team-access.md)
 
