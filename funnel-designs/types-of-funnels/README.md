@@ -12,6 +12,20 @@ OpusBoosterには、目的に合わせてすぐに使える複数のファネル
 [value-ladder-guide.md](value-ladder-guide.md)
 {% endcontent-ref %}
 
+型を選んだあとに役立つ記事もあわせてご覧ください。音楽家・教室での使い方の例、登録後や購入後に送るメールの並び、案内を始める前の確認点をまとめています。
+
+{% content-ref url="use-cases-for-musicians.md" %}
+[use-cases-for-musicians.md](use-cases-for-musicians.md)
+{% endcontent-ref %}
+
+{% content-ref url="follow-up-emails.md" %}
+[follow-up-emails.md](follow-up-emails.md)
+{% endcontent-ref %}
+
+{% content-ref url="pre-launch-checklist.md" %}
+[pre-launch-checklist.md](pre-launch-checklist.md)
+{% endcontent-ref %}
+
 主なファネルの種類は以下のとおりです。
 
 * **リードジェネレーション** – 見込み客の連絡先情報を獲得するための2ステップファネル
@@ -20,11 +34,15 @@ OpusBoosterには、目的に合わせてすぐに使える複数のファネル
 * **オンボーディング** – クイズを使って新しいユーザーを製品・サービスに導くファネル
 * **アポイントメント予約** – 面談や相談の予約を受け付けるファネル
 * **オプトイン** – メールリスト登録を目的としたファネル
+* **アスクキャンペーンファネル** – 質問を1つだけ聞き、回答を次の講座や商品づくりに使うファネル
+* **ブリッジファネル** – 他社の申込ページへ送る前に、登録ページと紹介ページを挟むファネル
 * **オンラインコースファネル** – オンラインコースの販売・受講導線を作るファネル
 * **メンバーシップファネル** – 会員制コンテンツへの入会を促すファネル
 * **サミットファネル** – オンラインイベント（サミット）の集客用ファネル
 * **デジタルダウンロードファネル** – 電子書籍などのデジタル商品を配布・販売するファネル
 * **トリップワイヤーファネル** – 無料+送料や低価格商品を入口に「買い客」への転換をつくるファネル
+* **ブックファネル** – 本を入口に、ついで買いと購入直後の追加提案までをつなぐファネル
+* **ストアフロントファネル** – 少数の商品を1ページに並べ、それぞれの注文ページへ案内するファネル
 * **商品ローンチファネル** – 4本の動画シリーズを数日間かけて配信し、新商品をローンチするファネル
 * **VSL（ビデオセールスレター）ファネル** – 1本のセールス動画と注文フォームで完結する販売ファネル
 * **申込式ハイチケットファネル** – 申込フォームと1対1の個別相談で高単価商品を売るファネル
@@ -56,6 +74,14 @@ OpusBoosterには、目的に合わせてすぐに使える複数のファネル
 [opt-in.md](opt-in.md)
 {% endcontent-ref %}
 
+{% content-ref url="ask-campaign-funnel.md" %}
+[ask-campaign-funnel.md](ask-campaign-funnel.md)
+{% endcontent-ref %}
+
+{% content-ref url="bridge-funnel.md" %}
+[bridge-funnel.md](bridge-funnel.md)
+{% endcontent-ref %}
+
 {% content-ref url="online-course-funnel.md" %}
 [online-course-funnel.md](online-course-funnel.md)
 {% endcontent-ref %}
@@ -74,6 +100,14 @@ OpusBoosterには、目的に合わせてすぐに使える複数のファネル
 
 {% content-ref url="tripwire-funnel.md" %}
 [tripwire-funnel.md](tripwire-funnel.md)
+{% endcontent-ref %}
+
+{% content-ref url="book-funnel.md" %}
+[book-funnel.md](book-funnel.md)
+{% endcontent-ref %}
+
+{% content-ref url="storefront-funnel.md" %}
+[storefront-funnel.md](storefront-funnel.md)
 {% endcontent-ref %}
 
 {% content-ref url="product-launch-funnel.md" %}

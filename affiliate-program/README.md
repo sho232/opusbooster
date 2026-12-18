@@ -6,7 +6,7 @@
 
 🎉 OpusBoosterを紹介して毎月報酬を受け取りましょう！
 
-サブスクリプション収入の**20%を紹介料としてお支払い**します。紹介件数が40件を超えると紹介料は**40%に増加します！**
+サブスクリプション収入の**15%を紹介料としてお支払い**します。
 
 ### アフィリエイト登録はこちらから👇
 
@@ -66,7 +66,7 @@ OpusBoosterのビジョンは、世界中の個人と組織が、価値観とミ
 
 ### 👀 あなたのアフィリエイト・リンクを、オーディエンスが見つけやすい目につく場所に設置しましょう！
 
-_アフィリエイトリンクは、アクセス数の多い場所にさりげなく貼るのが効果的です。クッキーは30日間有効ですので、リンクを見つけやすくすることがとても大切です！_
+_アフィリエイトリンクは、アクセス数の多い場所にさりげなく貼るのが効果的です。クッキーは60日間有効ですので、リンクを見つけやすくすることがとても大切です！_
 
 * **SNSのプロフィール**
 * **メールの署名欄** → 平均的な人は**1日に121通のメールを送受信しています**！署名にアフィリエイトリンクを追加することで、あなたがメールを送るたびに、誰かがあなたのオファーについて知る機会を作ることができます。
@@ -99,7 +99,7 @@ OpusBosterを宣伝する方法はたくさんありますが、まずはここ�
 
 
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><a data-mention href="mru.md">mru.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x.png">header162x.png</a></td><td><a href="mru.md">mru.md</a></td></tr><tr><td><a data-mention href="opusboosternowosuru.md">opusboosternowosuru.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-3.png">header162x-3.png</a></td><td><a href="opusboosternowosuru.md">opusboosternowosuru.md</a></td></tr><tr><td><a data-mention href="puromshonno.md">puromshonno.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-4.png">header162x-4.png</a></td><td><a href="puromshonno.md">puromshonno.md</a></td></tr><tr><td><a data-mention href="afirieitoqa.md">afirieitoqa.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-5.png">header162x-5.png</a></td><td><a href="afirieitoqa.md">afirieitoqa.md</a></td></tr><tr><td><a data-mention href="afirieitonotsru.md">afirieitonotsru.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-6.png">header162x-6.png</a></td><td><a href="afirieitonotsru.md">afirieitonotsru.md</a></td></tr><tr><td><a data-mention href="mu-biao-she-ding.md">mu-biao-she-ding.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-7.png">header162x-7.png</a></td><td><a href="mu-biao-she-ding.md">mu-biao-she-ding.md</a></td></tr><tr><td><a data-mention href="opusboosterdemo.md">opusboosterdemo.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-8.png">header162x-8.png</a></td><td><a href="opusboosterdemo.md">opusboosterdemo.md</a></td></tr><tr><td><a data-mention href="snsnotopikku.md">snsnotopikku.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-10.png">header162x-10.png</a></td><td><a href="snsnotopikku.md">snsnotopikku.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><a data-mention href="email-templates.md">email-templates.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x.png">header162x.png</a></td><td><a href="email-templates.md">email-templates.md</a></td></tr><tr><td><a data-mention href="share-your-experience.md">share-your-experience.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-3.png">header162x-3.png</a></td><td><a href="share-your-experience.md">share-your-experience.md</a></td></tr><tr><td><a data-mention href="where-to-promote.md">where-to-promote.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-4.png">header162x-4.png</a></td><td><a href="where-to-promote.md">where-to-promote.md</a></td></tr><tr><td><a data-mention href="affiliate-faq.md">affiliate-faq.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-5.png">header162x-5.png</a></td><td><a href="affiliate-faq.md">affiliate-faq.md</a></td></tr><tr><td><a data-mention href="recommended-tools.md">recommended-tools.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-6.png">header162x-6.png</a></td><td><a href="recommended-tools.md">recommended-tools.md</a></td></tr><tr><td><a data-mention href="goal-setting.md">goal-setting.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-7.png">header162x-7.png</a></td><td><a href="goal-setting.md">goal-setting.md</a></td></tr><tr><td><a data-mention href="demo-videos.md">demo-videos.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-8.png">header162x-8.png</a></td><td><a href="demo-videos.md">demo-videos.md</a></td></tr><tr><td><a data-mention href="social-post-topics.md">social-post-topics.md</a></td><td></td><td></td><td><a href="../.gitbook/assets/header162x-10.png">header162x-10.png</a></td><td><a href="social-post-topics.md">social-post-topics.md</a></td></tr></tbody></table>
 
 ***
 
@@ -109,7 +109,7 @@ OpusBosterを宣伝する方法はたくさんありますが、まずはここ�
 
 あなたがOpusBoosterに紹介したユーザーからのサブスクリプション収入の合計に応じて報酬が支払われます。
 
-ペイアウト（出金）は、30日の保留期間を過ぎた出金可能残高が¥10,000を超えた場合に、出金申請が可能となります。
+ペイアウト（出金）は、30日の保留期間を過ぎた出金可能残高が¥10,000以上になると、出金申請が可能となります。
 
 PayPalまたは銀行振込でのお支払いとなります。
 

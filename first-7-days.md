@@ -1,5 +1,5 @@
 ---
-description: OpusBoosterを使い始めてから最初の7日間でやることを、1日ずつのチェックリストにした新規ユーザー向けガイド。テンプレート選択からメール設定、独自ドメイン、最初のファネル公開まで迷わず進めます。
+description: OpusBoosterを使い始めてから最初の7日間でやることを、1日ずつのチェックリストにした新規ユーザー向けガイド。サイト作りからメール設定、独自ドメイン、最初のファネル公開まで迷わず進めます。
 ---
 
 # ✅ 最初の7日間チェックリスト
@@ -8,47 +8,54 @@ OpusBoosterを使い始めたら、まずこの7日間の流れに沿って土�
 
 「やりたいこと」がすでに決まっている方は、[目的別サクセスマップ](success-map.md)と並行して使ってください。この7日間は「どのゴールの人にも共通する土台作り」です。
 
-## Day 1｜テンプレートを選んで、公開できる状態にする
+## Day 1｜サイトの土台を作る
 
-**今日のゴール: OpusBoosterで何ができるかを理解し、サブドメインでページが表示される状態にする**
+**今日のゴール: AI に教室向けのデザインを提案してもらい、サイトができて、サブドメインでページが開くのを確かめる**
 
-* [ ] アカウント作成後に表示される「テーマを選択して開始する」画面で、作りたいものに近いカテゴリ（ランディングページ／オンラインストア／ウェブサイト／ファネル）からテンプレートを選ぶ
-* [ ] 「ウェブサイト」または「オンラインストア」を選んだ場合は、続けて表示される設定ウィザードでブランドカラー・ロゴを設定する（30秒ほどで完了します。あとから変更できるので、迷ったら「ステップをスキップ」でも大丈夫です）
-* [ ] [ウェブサイトとファネルについて](platform/getting-started/websites-and-funnels.md)を読み、2つの作り方の違いを理解する
-* [ ] [ダッシュボード概要](platform/website-funnel-builder/dashboard-overview.md)で画面の見方を覚える
+* [ ] [10の質問](platform/website-funnel-builder/ai-customize-template.md#ten-questions)の答えを書き出す（質問のところだけ見て書き出したら、このページに戻ってください。AI に教室のことを伝えるときの材料になります。分からないところは空けておきます）
+* [ ] アカウント作成後に「**どのように始めますか?**」の画面が出たら、「**テンプレートから始める**」を選び、カテゴリーの「**拠点サイト**」から教室に近いものを選んで、[AIと一緒に、教室のホームページを作る](platform/getting-started/start-guide-ai.md)の Step 2 まで進める（終わったら、このページに戻ってください）
+  * AI を使わない方は、同じようにテンプレートを選んで、[AIを使わずに、教室のホームページを作る](platform/getting-started/start-guide-manual.md)の Step 1 へ
+  * まず1ページだけ作りたい方は、テンプレートの一覧の上の案内にある「**自己紹介ページで始める**」（あとから[ページを1枚ずつ足せます](platform/getting-started/grow-from-first-page.md)）
+  * ファネルやネットショップから始めたい方は、テンプレートの一覧の上のタブから選ぶ
+* [ ] ブランドカラーとロゴの画面が出たら設定する（あとから変えられます。迷ったら「**ステップをスキップ**」で大丈夫です）
+* [ ] 編集画面の上にあるアドレスを押して、自分のページが開くのを確かめる
+* [ ] [ウェブサイトとファネルについて](platform/getting-started/websites-and-funnels.md)を読む
+* [ ] [ダッシュボード概要](platform/website-funnel-builder/dashboard-overview.md)を読む
 * [ ] [言語とタイムゾーンの設定](platform/website-funnel-builder/language-timezone.md)を日本に合わせる
 
-<figure><img src=".gitbook/assets/first-7-days-template-select.png" alt=""><figcaption>テンプレート選択画面。ランディングページ・オンラインストア・ウェブサイト・ファネルからカテゴリを選びます</figcaption></figure>
+<figure><img src=".gitbook/assets/first-7-days-template-select.png" alt="カテゴリーで「拠点サイト」を選んだ、テンプレートの一覧"><figcaption>AI を使わずにテンプレートから始めた場合。カテゴリーで「拠点サイト」を選んだところ。「プレビュー」で中身を先に見られます</figcaption></figure>
 
-<figure><img src=".gitbook/assets/first-7-days-setup-wizard.png" alt=""><figcaption>設定ウィザード。ブランドカラーとロゴを設定すると、30秒でパーソナライズされたサイトが完成します</figcaption></figure>
+<figure><img src=".gitbook/assets/first-7-days-setup-wizard.png" alt="ブランドカラーとブランドロゴを設定する画面"><figcaption>ブランドカラーとロゴの画面。あとから変えられるので、スキップしても大丈夫です</figcaption></figure>
 
 {% hint style="info" %}
-独自ドメインはまだ必要ありません。テンプレートを選んだ時点で、OpusBoosterのサブドメインですでにページが公開できる状態になっています。独自ドメインへの切り替えはDay 4で扱います。
+新しく作ったサイトは、アドレスを開くと、見本や仕上がる前の中身が外から見えることがあります。**自分の内容に直して公開するまでは、アドレスを人に案内しないでください。**
+
+独自ドメインはまだ必要ありません。切り替えは Day 3 で扱います。
 {% endhint %}
 
-## Day 2｜サイトの顔を作る
+## Day 2｜サイトの顔を作って、公開する
 
-**今日のゴール: トップページと基本ページを形にする**
+**今日のゴール: ページを自分の教室の内容に仕上げて、公開する**
 
 * [ ] [ビルダーでページを編集する方法](platform/getting-started/edit-pages-in-builder.md)で編集操作に慣れる
-* [ ] [新規ページの追加](platform/website-funnel-builder/add-pages.md)と[新規ブロックの追加](platform/website-funnel-builder/add-blocks.md)でページを組み立てる
-* [ ] [フォントの設定](platform/website-funnel-builder/font-settings.md)と[フッター](platform/getting-started/footer.md)でサイト全体の見た目を整える
+* [ ] 中のページを、[AIと一緒に、教室のホームページを作る](platform/getting-started/start-guide-ai.md)の Step 3 のとおり「**AIで更新**」で1枚ずつ仕上げる（終わったら、このページに戻ってください。公開は、下の手順で行います）
+  * AI を使わない方は、[AIを使わずに、教室のホームページを作る](platform/getting-started/start-guide-manual.md)の Step 3 のとおり、書き出した答えを見ながら1か所ずつ打ち替える
+  * テンプレートから始めて、AI に直してもらいたい方は、[拠点サイトのテンプレートを、AIと一緒に直す](platform/website-funnel-builder/ai-customize-template.md)の手順3〜4（10の質問は Day 1 で書き出したので、手順2は飛ばします）
+* [ ] 書いた覚えのない約束や、見本の料金・講師名・生徒さんの声が残っていないか、上から読む
+* [ ] [フッター](platform/getting-started/footer.md)に、見本の教室名やSNSのマークが残っていないか見る
+* [ ] 時間があれば、[フォントの設定](platform/website-funnel-builder/font-settings.md)で見た目を整える（後日でかまいません）
+* [ ] 緑の「**保存**」を押したあと、右上の公開ボタンから「**公開**」まで進める（[変更を公開する](platform/getting-started/publish-changes.md)）
+* [ ] 外のページを開いて、直した所が変わっているかを確かめる
 
-## Day 3｜メールの土台を作る
+1日で終わらなくても大丈夫です。トップページを直し終えてから公開してください。
 
-**今日のゴール: あなたのドメインから、迷惑メールにならずにメールが届く状態にする**
-
-* [ ] [メールドメインの接続](platform/email-and-automation/email-domain-connection.md)を設定する
-* [ ] [メールアカウント認証](platform/email-and-automation/email-account-verification.md)を済ませる
-* [ ] 自分宛てに[個別のメール送信](platform/email-and-automation/individual-emails.md)でテスト送信し、受信トレイに届くか確認する
-
-メールの土台は、リスト集め・注文通知・予約リマインダーなど、この後のすべての機能で使います。早めに整えるほど得をします。
+ページを足したいときは、[新規ページの追加](platform/website-funnel-builder/add-pages.md)と[新規ブロックの追加](platform/website-funnel-builder/add-blocks.md)をご覧ください。まずはトップページの1枚で十分です。
 
 {% hint style="info" %}
-メールドメインの接続には、独自ドメインが必要です。まだDay 4を済ませていない方は、先にドメインを取得しておくとスムーズです。
+保存しただけでは、外のページは変わりません。ここから先も、ページを直したら「保存」のあとに「公開」まで進めてください。
 {% endhint %}
 
-## Day 4｜本気で育てると決めたら、独自ドメインをつなぐ
+## Day 3｜本気で育てると決めたら、独自ドメインをつなぐ
 
 **今日のゴール: あなたのドメインでサイトが表示される状態にする**
 
@@ -59,8 +66,18 @@ OpusBoosterを使い始めたら、まずこの7日間の流れに沿って土�
 DNSの反映には数時間〜最大48時間かかることがあります。すぐに表示されなくても慌てなくて大丈夫です（[つまずいたときの確認方法はこちら](extra/troubleshooting.md#domain)）。
 
 {% hint style="info" %}
-まだドメインを持っていない、または「とりあえず動かしながら考えたい」という方は、この日は飛ばしてサブドメインのまま先に進んでOKです。独自ドメインへはあとから切り替えられます。ただし切り替えるとURLが変わり、それまで積み上がった検索評価は多少リセットされます。すでに本気で育てると決めている方は、早めにドメインを決めておくと、この手戻りを避けられます。
+まだドメインを持っていない、または「とりあえず動かしながら考えたい」という方は、この日は飛ばして、サブドメインのまま Day 5 に進んで大丈夫です（Day 4 のメールの設定には、独自ドメインが要ります）。独自ドメインへはあとから切り替えられます。ただし切り替えるとURLが変わり、それまで積み上がった検索評価は多少リセットされます。すでに本気で育てると決めている方は、早めにドメインを決めておくと、この手戻りを避けられます。
 {% endhint %}
+
+## Day 4｜メールの土台を作る
+
+**今日のゴール: あなたのドメインから、迷惑メールになりにくい形でメールを送れる状態にする**
+
+* [ ] [メールドメインの接続](platform/email-and-automation/email-domain-connection.md)を設定する
+* [ ] [メールアカウント認証](platform/email-and-automation/email-account-verification.md)を済ませる
+* [ ] 自分宛てに[個別のメール送信](platform/email-and-automation/individual-emails.md)でテスト送信し、受信トレイに届くか確認する
+
+メルマガや、登録後の自動メールを自分のドメインから送るための準備です。予約や注文の完了メールは、この設定を待たずに届きます。LINE の配信だけを使う方は、後回しで大丈夫です。
 
 ## Day 5｜決済と法務を整える（商品を売る予定の方）
 
@@ -78,7 +95,8 @@ DNSの反映には数時間〜最大48時間かかることがあります。す
 
 * [ ] [ファネルの種類一覧（バリューラダー別ガイド）](funnel-designs/types-of-funnels/value-ladder-guide.md)で自分に合う型を選ぶ
 * [ ] 迷ったら[オプトインファネル](funnel-designs/types-of-funnels/opt-in.md)から。テンプレートを開いて文言を差し替える
-* [ ] [ファネル概要](platform/funnels/funnel-overview.md)で公開までの流れを確認し、公開する
+* [ ] [ファネル概要](platform/funnels/funnel-overview.md)で流れを確認する
+* [ ] 緑の「**保存**」のあと、右上の公開ボタンから「**公開**」まで進め、[ファネルを案内する前のチェックリスト](funnel-designs/types-of-funnels/pre-launch-checklist.md)で確かめる
 
 完璧を目指さないのがコツです。まず1つ公開して、あとから[A/Bスプリットテスト](platform/funnels/ab-split-testing.md)で改善していきましょう。
 

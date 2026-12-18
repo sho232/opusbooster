@@ -6,7 +6,11 @@ description: OpusBooster公式サポートサイト。ウェブサイト・フ�
 
 ## 👏 ようこそ
 
-{% embed url="https://vimeo.com/849903350/9f47efb1a9" %}
+{% embed url="https://youtu.be/sbJRYT8yA2A" %}
+まずはこの動画から。OpusBooster のどの画面が何をする場所かを、約5分で見ていきます。最後に、最初にやる3つをお伝えします。
+{% endembed %}
+
+サイトのトップを直す手順は、[こちらの動画](https://youtu.be/ePd6ENKbssM)で。
 
 {% hint style="info" %}
 お客様に最高のサポートを提供することが、私たちの最優先事項です。
@@ -20,6 +24,12 @@ description: OpusBooster公式サポートサイト。ウェブサイト・フ�
 
 {% content-ref url="success-map.md" %}
 [success-map.md](success-map.md)
+{% endcontent-ref %}
+
+使い始めたばかりの方は、1日ずつ進めるチェックリストもあります。
+
+{% content-ref url="first-7-days.md" %}
+[first-7-days.md](first-7-days.md)
 {% endcontent-ref %}
 
 機能ごとに調べたい方は、以下のガイドからビジネスの仕組み化をはじめましょう！

@@ -11,15 +11,18 @@ description: やりたいことから逆算してOpusBoosterの使い方を探�
 * **これからビジネスを始める** → [共通セットアップ](success-map.md#setup)を済ませてから、[発信の仕組み](success-map.md#content)か[メールリスト集め](success-map.md#leads)へ
 * **売る商品・サービスはある** → [共通セットアップ](success-map.md#setup) → [商品を売る導線](success-map.md#sales)へ
 * **商品もメールリストもある** → [ファネルでの販売](success-map.md#sales)や[高単価商品の個別相談](success-map.md#sales)、[会員サイト化](success-map.md#membership)で次の階段へ
+* **SNS だけで活動しているアーティスト** → [アーティストのサクセスマップ](success-map-artists.md)で、進める順番を確認
 
 ## 共通セットアップ（すべての人の最初の一歩） <a href="#setup" id="setup"></a>
 
 どのゴールを目指す場合も、まずこの4つを済ませておくと後がスムーズです。時系列で1日ずつ進めたい方は、[最初の7日間チェックリスト](first-7-days.md)をどうぞ。
 
 1. [ウェブサイトとファネルについて](platform/getting-started/websites-and-funnels.md) — 2つの作り方の違いを理解する
-2. [カスタムドメインの接続](platform/getting-started/custom-domain.md) — あなた独自のドメインで公開する
-3. [メールドメインの接続](platform/email-and-automation/email-domain-connection.md) — メールがきちんと届くようにする
-4. [ビルダーでページを編集する方法](platform/getting-started/edit-pages-in-builder.md) — ページ編集の基本操作を覚える
+2. [ビルダーでページを編集する方法](platform/getting-started/edit-pages-in-builder.md)と[変更を公開する](platform/getting-started/publish-changes.md) — 直して、外に出すまでを覚える
+3. [カスタムドメインの接続](platform/getting-started/custom-domain.md) — あなた独自のドメインで公開する
+4. [メールドメインの接続](platform/email-and-automation/email-domain-connection.md) — メールがきちんと届くようにする
+
+教室や活動のサイトをこれから作る方は、[AIと一緒に、教室のホームページを作る](platform/getting-started/start-guide-ai.md)から始めてください。AI が教室向けのデザインを提案し、あなたの教室用に仕上げます。AI を使わずに進めたい方は、[AIを使わずに、教室のホームページを作る](platform/getting-started/start-guide-manual.md)をどうぞ。
 
 商品を販売する予定があれば、[決済サービスとの接続](platform/online-shop/payment-services.md)と[特商法の設定](platform/online-shop/tokushoho-setup-individual.md)もこの段階で済ませておきましょう。
 

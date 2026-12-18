@@ -22,6 +22,13 @@ OpusBoosterの[ブログ集客AI](../premium-article-generator.md)では、記�
 
 ---
 
+<!-- community:opusconnect -->
+{% hint style="info" %}
+**同じところでつまずいた方は**
+
+OpusConnect（OpusBoosterのユーザーコミュニティ）にも、操作でつまずいたときの質問と答えが集まっています。[OpusConnectを開く](https://opusbooster.com/me/opusconnect)（OpusBoosterへのログインが必要です）
+{% endhint %}
+
 <!-- cta:opusbooster -->
 {% hint style="success" %}
 **自分の場合はどう使えばいいか**
