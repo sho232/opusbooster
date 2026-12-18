@@ -12,12 +12,15 @@ OpusBoosterモバイルアプリは、OpusBoosterを契約している事業者�
 アプリのログインは、OpusBoosterに登録したメールアドレスで行います。パスワードは必要ありません。
 
 1. アプリを開き、**ログイン** を押します。OpusBoosterのログインページが開きます。
-2. **ログイン用メールを受け取る** を押し、画面の案内に沿って、OpusBoosterに登録したメールアドレスを送ります。
-3. 届いたメールに書かれた6桁の番号を入れます。
+2. **ログイン用メールを受け取る** を押します。「メールで管理画面に入る」のページが開きます。
+3. OpusBoosterに登録したメールアドレスを入れ、**ログイン用のメールを受け取る** を押します。
+4. 届いたメールに書かれた6桁の番号を入れます。
 
 <figure><img src="../.gitbook/assets/mobile-app-2026-12-18-start.png" alt="アプリを開いたときの画面。ログインのボタンと、OpusBoosterのログインページが開くという案内"><figcaption>アプリを開いたら、ログインを押します</figcaption></figure>
 
 <figure><img src="../.gitbook/assets/mobile-app-2026-12-18-login-page.png" alt="OpusBoosterのログインページ。上にログイン用メールを受け取るボタン、下にパスワードを設定済みの方向けの入力欄"><figcaption>上のログイン用メールを受け取るから入ります。パスワードを設定済みの方は下の欄からも入れます</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mobile-app-2026-12-18-email-login.png" alt="メールで管理画面に入るのページ。メールアドレスの入力欄と、ログイン用のメールを受け取るボタン"><figcaption>メールアドレスを入れて、ログイン用のメールを受け取るを押します</figcaption></figure>
 
 {% hint style="warning" %}
 アプリを開いた画面の「こちらから無料登録」と、ログインページの「登録」は、新しくアカウントを作る方向けです。すでにOpusBoosterをお使いの方は押さないでください。
