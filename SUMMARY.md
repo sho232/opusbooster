@@ -4,6 +4,7 @@
 * [🗺️ 目的別サクセスマップ](success-map.md)
 * [🎸 アーティストのサクセスマップ](success-map-artists.md)
 * [✅ 最初の7日間チェックリスト](first-7-days.md)
+* [📣 お知らせ（更新情報）](news.md)
 
 ## プラットフォーム <a href="#platform" id="platform"></a>
 
