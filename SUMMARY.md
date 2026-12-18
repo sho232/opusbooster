@@ -375,6 +375,7 @@
 * [予約を確認する](mobile-app/appointments.md)
 * [コミュニティのメンバーを確認する](mobile-app/members.md)
 * [フォームの受信と購読者リストを確認する](mobile-app/forms-and-subscribers.md)
+* [チームメンバーにアプリで見せるサイトを選ぶ（チームアクセス）](mobile-app/team-access.md)
 
 ## 内部インテグレーション <a href="#internal-integrations" id="internal-integrations"></a>
 
