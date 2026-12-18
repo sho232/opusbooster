@@ -75,4 +75,4 @@ description: スマホアプリで予約を期間ごとに確認し、予約者�
 
 * [管理画面（ホーム）の見方](home-dashboard.md)
 * [連絡先を確認・追加する](contacts.md)
-* [コミュニティのメンバーを確認する](members.md)
+* [サイトのメンバー（会員）を確認する](members.md)
