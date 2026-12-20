@@ -347,12 +347,11 @@
 * [設定画面の全体像](line-integration/arrange/settings-overview.md)
   * [友だち追加の入口と経路の計測](line-integration/settings/friend-add.md)
   * [キーワード応答ルール](line-integration/settings/keyword-rules.md)
-  * [チーム — 担当者の追加と権限](line-integration/settings/team.md)
   * [注文・予約・フォームの受信 — イベント連動とフォーム連携](line-integration/settings/opusbooster-integration.md)
   * [オートメーションから LINE シナリオを送る](line-integration/settings/automation-webhook.md)
   * [高度な紐づけ・購入連携](line-integration/settings/advanced-linking.md)
   * [Meta 広告連携 (CAPI)](line-integration/settings/meta-capi.md)
-  * [埋め込みパーツとご利用状況](line-integration/settings/embed-and-plan.md)
+  * [契約プランとご利用状況](line-integration/settings/embed-and-plan.md)
 
 ## オートウェビナー <a href="#webinar" id="webinar"></a>
 
