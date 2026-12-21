@@ -30,7 +30,7 @@ description: 設定画面にある項目の役割を地図のように確認す�
 
 ## 外部サービスとの連携
 
-「**注文・予約・フォームの受信**」は、注文・予約・フォーム送信などの出来事を受け取るための設定です。詳しくは[受信設定](../settings/opusbooster-integration.md)をご覧ください。「**フォーム回答の設定**」ではフォーム回答の扱いを登録します。「**LINE ログイン連携**」と「**購入者と LINE の自動ひも付け**」は[高度な紐づけ・購入連携](../settings/advanced-linking.md)をご覧ください。「**Meta 広告の連携**」は[Meta CAPI](../settings/meta-capi.md)で確認できます。
+「**注文・予約・フォームの受信**」は、注文・予約・フォーム送信などの出来事を受け取るための設定です。詳しくは[受信設定](../settings/opusbooster-integration.md)をご覧ください。「**フォーム回答の設定**」ではフォーム回答の扱いを登録します。「**LINE ログイン連携**」と「**購入者と LINE の自動ひも付け**」は[高度な紐づけ・購入連携](../settings/advanced-linking.md)をご覧ください。「**Meta 広告の連携**」は、友だち追加や購入などの出来事を Meta 広告の計測へ送る設定です。詳しくは[Meta 広告の連携](../settings/meta-capi.md)をご覧ください。
 
 <figure><img src="../../.gitbook/assets/line-settings-advanced.png" alt=""><figcaption>外部との連携に関するカード</figcaption></figure>
 
