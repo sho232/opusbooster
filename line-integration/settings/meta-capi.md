@@ -41,6 +41,8 @@ LINE 公式アカウントとの接続が済んでいない場合は、先に[�
 
 この保存だけでは、まだ何も送りません。
 
+<figure><img src="../../.gitbook/assets/line-meta-capi-basic.png" alt=""><figcaption>「基本設定」に Pixel ID・アクセストークン・プライバシーポリシーの URL を入れます</figcaption></figure>
+
 ### 3. 「イベント対応表」で、送る出来事を決めます
 
 「**＋ 対応表を追加**」を選び、「きっかけ」と「Meta イベント名」を選びます。
@@ -55,6 +57,8 @@ LINE 公式アカウントとの接続が済んでいない場合は、先に[�
 「まだ送信されません」の下に並ぶ種類は、いまは選んでも送られません。
 
 追加した行は「無効」で作られます。一覧で「有効」に切り替えると、送る対象になります。同じきっかけで有効な行が複数あるときは、優先度の数字がいちばん小さい 1 行だけが送られます。
+
+<figure><img src="../../.gitbook/assets/line-meta-capi-mappings.png" alt=""><figcaption>「イベント対応表」で送る出来事を決め、「配信スイッチ」で ON にします</figcaption></figure>
 
 {% hint style="info" %}
 予約と購入を、サイトに置いた Meta ピクセルでも送っている場合は、同じ出来事が二重に数えられます。どちらか一方にしてください。
@@ -80,6 +84,8 @@ Pixel ID・アクセストークン・プライバシーポリシーの URL と�
 ## 送信の状態を見る
 
 「接続状態」の「**直近 7 日の送信**」で、件数を確かめられます。
+
+<figure><img src="../../.gitbook/assets/line-meta-capi-status.png" alt=""><figcaption>「接続状態」で、設定の内容と直近 7 日の送信の件数を確かめます</figcaption></figure>
 
 | 表示 | 意味 |
 | --- | --- |
