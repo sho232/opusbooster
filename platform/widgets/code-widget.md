@@ -1,24 +1,47 @@
-# コードウィジェット
+---
+description: 自分で用意したHTML・CSS・JavaScriptを、CODE PROでページに入れる手順です。
+---
 
-ウェブサイトやファネルにコードを追加する必要がありますか？問題ありません。
+# コードをページに入れる
 
-コードウィジェットを追加するには、ウィジェット > その他のウィジェットへ移動し、コードウィジェットを選択します。
+自分で用意した HTML・CSS・JavaScript は、「**CODE PRO**」のウィジェットでページに入れます。
 
-![](https://1369750374-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWQDl1MvGQxbiNyVOzW8v%2Fuploads%2Fr0vp0wTuAOX0BQyCx9cT%2Fcode.PNG?alt=media\&token=3f468052-2adf-42f7-94ad-5ef559e71933)
+{% hint style="info" %}
+以前あった「コード」のウィジェットは、一覧からなくなりました。いまは「CODE PRO」を使います。
+{% endhint %}
 
-### **コードの設定** <a href="#edit-code" id="edit-code"></a>
+{% hint style="warning" %}
+**以前の「コード」をすでに使っている方へ**
 
+ページに置いてある「コード」は、これまでどおり表示されます。CODE PRO に置き換える必要はありません。
 
+ただし、**一度消すと、同じウィジェットは一覧から置き直せません。** そのあとは CODE PRO に入れることになります。消す前に、中のコードをコピーして、メモなどに残しておくと安心です。
+{% endhint %}
 
-設定アイコンからお好みのコード言語形式を選択します。
+やりたいことに合わせて、次の記事もご覧ください。
 
-![](https://1369750374-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWQDl1MvGQxbiNyVOzW8v%2Fuploads%2FICnWnFhnjpFiEPDhrY1B%2Fcode%20add.PNG?alt=media\&token=5d94fa0f-fbcf-4465-b875-36a4ce46ef72)
+* ほかのサービスでもらったコードを貼りたい → [埋め込みコードをページに貼る](embed-widget.md)
+* コードは書けないけれど、押すと動く部品がほしい → [Code Proで、押すと動く部品をAIに作ってもらう](../website-funnel-builder/ai-code-pro.md)
 
-### **コードの編集**
+## コードを入れる
 
-次に、以下のようにソースコードボックスに直接コードを追加してください。
+1. ビルダーの左の列で、上から2つ目のアイコンを押します。「**ウィジェットを追加**」と出ます。
+2. 「**ベーシック**」の中の「**CODE PRO**」を、置きたい場所へドラッグします。
+3. 右側に開いた画面で「**HTML**」「**CSS**」「**JS**」を切り替え、それぞれの欄にコードを入れます。
+4. 「**変更を適用**」を押します。
+5. 右上の × で閉じ、緑の「**保存**」が出たら押します。
 
-![](https://1369750374-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FWQDl1MvGQxbiNyVOzW8v%2Fuploads%2FbJ4qBUuhEaYwyqv67zb6%2FEDIT%20CODE.PNG?alt=media\&token=5e76a440-6b21-4f04-b26c-39d3c1af02ec)
+<figure><img src="../../.gitbook/assets/embed-01-html.jpg" alt="HTMLの欄にコードを入れたところ"><figcaption><p>欄にコードを入れると、下に「変更を適用」が出ます</p></figcaption></figure>
+
+自分で入れるだけなら、AIのクレジットは使いません。
+
+{% hint style="warning" %}
+**動きと見た目は、公開したページで確かめてください。** ビルダーの中では、一部が表示されないことがあります。
+{% endhint %}
+
+{% hint style="danger" %}
+ビルダーの上にある「ビルダー｜コード」の切り替えは、別の機能です。「コード」を押すと、ページの中身全体が空のコードの部品1つに切り替わります。この記事の作業では押さないでください。
+{% endhint %}
 
 ---
 
