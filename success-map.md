@@ -83,7 +83,7 @@ description: やりたいことから逆算してOpusBoosterの使い方を探�
 1. [ブログを始める](blog/starting-a-blog.md) — ブログの土台を作る
 2. [AIプロフィール設定の使い方](blog/ai-profile-settings.md) — AIにあなたらしさを覚えさせる（最初の一度だけ）
 3. [ブログ集客AIの使い方](blog/premium-article-generator.md) — AIと一緒に記事を作る
-4. [SNS運用AIの利用条件と申し込み方法](sns-unyou-ai/getting-started/eligibility-and-signup.md) — SNS投稿の自動生成を始める（Expandプラン以上）
+4. [SNS運用AIの利用条件と申し込み方法](sns-unyou-ai/getting-started/eligibility-and-signup.md) — SNS投稿の自動生成を始める（使い方はプランによって違います）
 5. [SNS投稿戦略ガイド](extra/sns-strategy-guide.md) — 発信の戦略を立てる
 
 ## 📅 予約を受け付けたい <a href="#booking" id="booking"></a>
