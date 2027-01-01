@@ -18,7 +18,7 @@ description: オートメーションのメールに、開催日時と視聴ペ�
 
 左メニューの「**オートウェビナー**」→「**セットアップ**」で開きます。ウェビナーの画面の「お知らせメールの準備」からも入れます。
 
-<figure><img src="../../.gitbook/assets/webinar-setup.png" alt=""><figcaption>セットアップ。4 項目のうち、用意できたものを「完了」にします</figcaption></figure>
+<figure><img src="../../.gitbook/assets/webinar-setup.png" alt=""><figcaption>セットアップ。まだの項目が先に並びます。用意できたものにチェックを入れます</figcaption></figure>
 
 ## 4 項目の作り方
 
@@ -42,7 +42,7 @@ description: オートメーションのメールに、開催日時と視聴ペ�
 
 ## 完了にする
 
-用意できた項目の「**用意できた**」にチェックを入れます。4 項目すべてが確認済みになると、画面の上に「いまは 4 項目中 4 項目が確認済みです」と出ます。
+用意できた項目の「**用意できた**」にチェックを入れます。済んだ項目には「確認済み」と付きます。4 項目すべてが確認済みになると、画面の上に「いまは 4 項目中 4 項目が確認済みです」と出ます。
 
 <figure><img src="../../.gitbook/assets/webinar-setup-done.png" alt=""><figcaption>4 項目が確認済みになった状態</figcaption></figure>
 
